@@ -1,0 +1,82 @@
+{
+  "mode": "combined",
+  "class_names": [
+    "Y - Exercise",
+    "니푸쉬업",
+    "덤벨 벤트오버 로우",
+    "딥스",
+    "라잉 레그 레이즈",
+    "랫풀 다운",
+    "로잉머신",
+    "바벨 데드리프트",
+    "바벨 런지",
+    "바벨 로우",
+    "바이시클 크런치",
+    "케이블 크런치"
+  ],
+  "model": "ResNet18",
+  "pretrained": "ImageNet",
+  "fine_tuning": "partial",
+  "trainable_layers": [
+    "layer4",
+    "fc"
+  ],
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 32,
+  "lr": 0.0003,
+  "dropout": 0.0,
+  "early_stopping": false,
+  "patience": 5,
+  "min_delta": 0.0,
+  "weight_decay": 0.0001,
+  "crop_schema": "resize-first-v2-torso-wrist-knee",
+  "crop_specs": {
+    "combined": [
+      [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      0.25
+    ],
+    "torso": [
+      [
+        5,
+        6,
+        11,
+        12
+      ],
+      0.2
+    ],
+    "wrist": [
+      [
+        9,
+        10
+      ],
+      0.5
+    ],
+    "knee": [
+      [
+        13,
+        14
+      ],
+      0.5
+    ]
+  },
+  "train_originals": 8113,
+  "train_images": 10001,
+  "val_images": 1426,
+  "root": "G:\\내 드라이브\\Project\\Project_2.1_CV\\fitness_re_dataset",
+  "crops": "G:\\내 드라이브\\Project\\Project_2.1_CV\\module\\prepared_crops_v2",
+  "mapping": "G:\\내 드라이브\\Project\\Project_2.1_CV\\module\\class_mapping.csv"
+}
